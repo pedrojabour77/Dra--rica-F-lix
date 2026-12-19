@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
+
+  <title>Dra. Érica Félix | Harmonização Facial &amp; Estética Avançada em Niterói</title>
+  <meta name="description" content="Harmonização facial, Full Face, preenchimento labial e toxina botulínica com naturalidade e segurança. Atendimento em Icaraí, Centro e Piratininga, Niterói - RJ. Nota 5,0 no Google.">
+  <meta name="theme-color" content="#141210">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Dra. Érica Félix — Estética Avançada">
+  <meta property="og:title" content="Dra. Érica Félix — Harmonização Facial &amp; Estética Avançada">
+  <meta property="og:description" content="Rejuvenescimento e Full Face com naturalidade e segurança. Icaraí, Centro e Piratininga — Niterói. Nota 5,0 no Google.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23141210'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23C69C53' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='24' fill='%23C69C53'%3EEF%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            marfim: '#F5EFE8',
+            grafite: '#141210',
+            cafe: '#1F1A16',
+            ouro: '#C69C53',
+            bronze: '#8B5E3C',
+            linho: '#E5D7C1',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    html, body { overflow-x: hidden; }
+    body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s ease, transform .9s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    .reveal-d1 { transition-delay: .1s; } .reveal-d2 { transition-delay: .2s; } .reveal-d3 { transition-delay: .3s; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+      .wa-pulse::before { animation: none !important; }
+    }
+
+    /* Selo EF */
+    .seal { position: relative; display: inline-flex; align-items: center; justify-content: center; border-radius: 9999px; background: #141210; flex-shrink: 0; }
+    .seal::after { content: ''; position: absolute; inset: 12%; border-radius: 9999px; border: 1px solid rgba(198,156,83,.75); border-right-color: transparent; transform: rotate(-35deg); }
+    .seal span { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 500; color: #C69C53; letter-spacing: -.04em; line-height: 1; position: relative; z-index: 1; }
+
+    .gold-text { background: linear-gradient(100deg, #8B5E3C 0%, #C69C53 45%, #E3C68E 60%, #C69C53 80%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .gold-line { height: 1px; background: linear-gradient(90deg, transparent, #C69C53, transparent); }
+
+    .img-frame { background: radial-gradient(120% 90% at 30% 20%, #EFE3D2 0%, #E5D7C1 45%, #D8C3A3 100%); }
+    .img-frame img.is-broken { display: none; }
+
+    .placeholder-frame { background:
+      repeating-linear-gradient(135deg, rgba(139,94,60,.05) 0 1px, transparent 1px 14px),
+      linear-gradient(160deg, #F5EFE8 0%, #EADFCF 100%); }
+
+    .wa-pulse::before { content: ''; position: absolute; inset: 0; border-radius: 9999px; background: #C69C53; opacity: .35; animation: pulse 2.6s ease-out infinite; z-index: -1; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .4; } 100% { transform: scale(1.6); opacity: 0; } }
+
+    .tab-btn[aria-selected="true"] { background: #141210; color: #F5EFE8; border-color: #141210; }
+    .tab-btn[aria-selected="true"] .tab-num { color: #C69C53; }
+
+    .scroll-x { scrollbar-width: none; -ms-overflow-style: none; }
+    .scroll-x::-webkit-scrollbar { display: none; }
+
+    header.is-scrolled { background: rgba(245,239,232,.92); box-shadow: 0 1px 0 rgba(31,26,22,.08); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  </style>
+</head>
+
+<body class="bg-marfim text-cafe font-sans">
+
+  <!-- Aviso de prévia -->
+  <div class="bg-grafite text-marfim/70 text-[11px] sm:text-xs text-center px-4 py-2 leading-snug">
+    <span class="text-ouro">◆</span> Prévia demonstrativa elaborada com base em informações públicas — versão final personalizada com o material oficial da clínica.
+  </div>
+
+  <!-- Header -->
+  <header id="topo" class="sticky top-0 z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-[72px] flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3 min-w-0" aria-label="Dra. Érica Félix — início">
+        <span class="seal w-11 h-11"><span class="text-xl">EF</span></span>
+        <span class="min-w-0 leading-tight">
+          <span class="block font-serif text-[15px] sm:text-base font-semibold tracking-[.18em] text-cafe truncate">DRA. ÉRICA FÉLIX</span>
+          <span class="block text-[10px] sm:text-[11px] tracking-[.22em] uppercase text-bronze">Estética Avançada</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-9 text-sm text-cafe/75" aria-label="Navegação principal">
+        <a href="#especialidades" class="hover:text-bronze transition-colors">Especialidades</a>
+        <a href="#sobre" class="hover:text-bronze transition-colors">Sobre</a>
+        <a href="#avaliacoes" class="hover:text-bronze transition-colors">Avaliações</a>
+        <a href="#unidades" class="hover:text-bronze transition-colors">Unidades</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a data-wa href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-2 border border-cafe/80 text-cafe text-[13px] font-medium px-5 py-2.5 rounded-full hover:bg-grafite hover:text-marfim hover:border-grafite transition-colors">
+          Agendar Avaliação
+        </a>
+        <button id="menuBtn" type="button" class="lg:hidden w-11 h-11 inline-flex items-center justify-center rounded-full border border-cafe/15" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-cafe/10 bg-marfim">
+      <nav class="max-w-7xl mx-auto px-5 py-4 flex flex-col text-base" aria-label="Navegação mobile">
+        <a href="#especialidades" class="py-3 border-b border-cafe/5">Especialidades</a>
+        <a href="#sobre" class="py-3 border-b border-cafe/5">Sobre</a>
+        <a href="#avaliacoes" class="py-3 border-b border-cafe/5">Avaliações</a>
+        <a href="#unidades" class="py-3">Unidades</a>
+        <a data-wa href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center justify-center gap-2 bg-grafite text-marfim py-3.5 rounded-full text-sm font-medium">
+          <i data-lucide="message-circle" class="w-4 h-4 text-ouro"></i> Agendar Avaliação
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- HERO -->
+    <section class="relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-10 sm:pt-16 lg:pt-20 pb-16 lg:pb-28 grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <!-- Coluna esquerda -->
+        <div class="lg:col-span-7 lg:pr-8">
+          <p class="reveal inline-flex items-center gap-3 text-[10.5px] sm:text-xs tracking-[.22em] uppercase text-bronze font-medium">
+            <span class="w-8 h-px bg-ouro"></span> Niterói - RJ • Icaraí, Centro &amp; Piratininga
+          </p>
+          <h1 class="reveal reveal-d1 mt-6 font-serif text-[42px] leading-[1.02] sm:text-6xl lg:text-[76px] font-medium text-cafe">
+            Rejuvenescimento e <em class="gold-text font-medium">Full Face</em> com naturalidade e segurança.
+          </h1>
+          <p class="reveal reveal-d2 mt-6 text-base sm:text-lg text-cafe/70 leading-relaxed max-w-xl">
+            Protocolos personalizados de harmonização facial, preenchimento labial e toxina botulínica conduzidos com rigor técnico e atendimento acolhedor.
+          </p>
+          <div class="reveal reveal-d3 mt-9 flex flex-col sm:flex-row gap-3">
+            <a data-wa href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2.5 bg-grafite text-marfim px-7 py-4 rounded-full text-sm font-medium hover:bg-cafe transition-colors shadow-[0_10px_30px_-12px_rgba(20,18,16,.6)]">
+              <i data-lucide="message-circle" class="w-[18px] h-[18px] text-ouro"></i> Agendar Avaliação no WhatsApp
+            </a>
+            <a href="#especialidades"
+               class="inline-flex items-center justify-center gap-2 border border-cafe/25 text-cafe px-7 py-4 rounded-full text-sm font-medium hover:border-bronze hover:text-bronze transition-colors">
+              Conhecer Especialidades <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <div class="reveal mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-cafe/70">
+            <span class="inline-flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-bronze"></i> Farmacêutica Esteta</span>
+            <span class="inline-flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 text-bronze"></i> Resultados naturais</span>
+            <span class="inline-flex items-center gap-2"><i data-lucide="heart-handshake" class="w-4 h-4 text-bronze"></i> Atendimento acolhedor</span>
+          </div>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="lg:col-span-5 relative">
+          <div class="reveal relative img-frame rounded-t-[999px] rounded-b-[28px] overflow-hidden aspect-[4/5] sm:aspect-[5/6] lg:aspect-[4/5] ml-8 sm:ml-20 lg:ml-6">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                 alt="Paciente em atendimento de estética facial em ambiente minimalista em tons quentes"
+                 class="w-full h-full object-cover" loading="eager" onerror="this.classList.add('is-broken')">
+            <div class="absolute inset-0 bg-gradient-to-t from-grafite/30 via-transparent to-transparent"></div>
+          </div>
+
+          <!-- Card escuro -->
+          <div class="reveal reveal-d2 relative -mt-28 sm:-mt-36 lg:absolute lg:mt-0 lg:-left-16 lg:bottom-10 w-[88%] sm:w-80 bg-grafite text-marfim rounded-[24px] p-6 shadow-[0_30px_60px_-20px_rgba(20,18,16,.55)]">
+            <div class="flex items-center gap-4">
+              <span class="seal w-14 h-14 ring-1 ring-ouro/30"><span class="text-2xl">EF</span></span>
+              <div>
+                <p class="font-serif text-lg tracking-[.12em]">DRA. ÉRICA FÉLIX</p>
+                <p class="text-[11px] tracking-[.2em] uppercase text-ouro/90">CRF/RJ 17931</p>
+              </div>
+            </div>
+            <div class="gold-line my-5"></div>
+            <div class="flex items-center gap-1 text-ouro" aria-hidden="true">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="mt-2 text-sm text-marfim/85"><strong class="font-semibold text-marfim">Nota 5,0 no Google Maps</strong> • 34 avaliações</p>
+            <a data-wa href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer"
+               class="mt-5 w-full inline-flex items-center justify-center gap-2 bg-ouro text-grafite py-3 rounded-full text-sm font-semibold hover:bg-[#d4ad69] transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> Falar com a Dra. agora
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPECIALIDADES -->
+    <section id="especialidades" class="bg-white py-20 sm:py-28 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-7">
+            <p class="reveal text-xs tracking-[.22em] uppercase text-bronze font-medium">Especialidades &amp; Protocolos</p>
+            <h2 class="reveal reveal-d1 mt-4 font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-medium">Cada rosto pede um <em class="text-bronze">plano único.</em></h2>
+          </div>
+          <p class="reveal reveal-d2 lg:col-span-5 text-cafe/65 leading-relaxed lg:pb-2">
+            Nenhum protocolo é aplicado “de prateleira”. A avaliação define o que realçar, o que suavizar e — tão importante quanto — o que preservar.
+          </p>
+        </div>
+
+        <!-- Abas -->
+        <div class="mt-12 grid lg:grid-cols-12 gap-6 lg:gap-10">
+          <div class="lg:col-span-4">
+            <div role="tablist" aria-label="Especialidades" class="scroll-x -mx-5 px-5 lg:mx-0 lg:px-0 flex lg:flex-col gap-2.5 overflow-x-auto lg:overflow-visible pb-1">
+              <button role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" class="tab-btn shrink-0 text-left flex items-center gap-4 border border-linho rounded-2xl px-5 py-4 lg:py-5 transition-colors hover:border-ouro">
+                <span class="tab-num font-serif italic text-xl text-bronze">01</span>
+                <span class="text-sm font-medium whitespace-nowrap lg:whitespace-normal">Harmonização Facial &amp; Full Face</span>
+              </button>
+              <button role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1" class="tab-btn shrink-0 text-left flex items-center gap-4 border border-linho rounded-2xl px-5 py-4 lg:py-5 transition-colors hover:border-ouro">
+                <span class="tab-num font-serif italic text-xl text-bronze">02</span>
+                <span class="text-sm font-medium whitespace-nowrap lg:whitespace-normal">Preenchimento Labial</span>
+              </button>
+              <button role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1" class="tab-btn shrink-0 text-left flex items-center gap-4 border border-linho rounded-2xl px-5 py-4 lg:py-5 transition-colors hover:border-ouro">
+                <span class="tab-num font-serif italic text-xl text-bronze">03</span>
+                <span class="text-sm font-medium whitespace-nowrap lg:whitespace-normal">Toxina Botulínica &amp; Rejuvenescimento</span>
+              </button>
+              <button role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1" class="tab-btn shrink-0 text-left flex items-center gap-4 border border-linho rounded-2xl px-5 py-4 lg:py-5 transition-colors hover:border-ouro">
+                <span class="tab-num font-serif italic text-xl text-bronze">04</span>
+                <span class="text-sm font-medium whitespace-nowrap lg:whitespace-normal">Bioestimuladores &amp; Cuidados Avançados</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8">
+            <!-- Painel 1 -->
+            <article role="tabpanel" id="panel-1" aria-labelledby="tab-1" class="tab-panel border border-linho rounded-[28px] p-7 sm:p-10 bg-marfim/60 grid sm:grid-cols-5 gap-8 items-center min-h-[340px]">
+              <div class="sm:col-span-3">
+                <i data-lucide="scan-face" class="w-9 h-9 text-ouro"></i>
+                <h3 class="mt-5 font-serif text-3xl sm:text-4xl font-medium leading-tight">Harmonização Facial &amp; Full Face</h3>
+                <p class="mt-4 text-cafe/70 leading-relaxed">Planejamento facial completo e individualizado, respeitando a anatomia e os traços naturais de cada paciente.</p>
+                <a data-wa="Olá Dra. Érica! Vim pelo site e gostaria de agendar uma avaliação de Harmonização Facial / Full Face." href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-2 bg-grafite text-marfim px-6 py-3.5 rounded-full text-sm font-medium hover:bg-cafe transition-colors">
+                  Agendar este protocolo <i data-lucide="arrow-up-right" class="w-4 h-4 text-ouro"></i>
+                </a>
+              </div>
+              <ul class="sm:col-span-2 space-y-3 text-sm text-cafe/75 sm:border-l sm:border-linho sm:pl-7">
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Análise de proporções e simetria</li>
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Plano por etapas, explicado em detalhes</li>
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Foco em equilíbrio, não em exagero</li>
+              </ul>
+            </article>
+            <!-- Painel 2 -->
+            <article role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden class="tab-panel border border-linho rounded-[28px] p-7 sm:p-10 bg-marfim/60 grid sm:grid-cols-5 gap-8 items-center min-h-[340px]">
+              <div class="sm:col-span-3">
+                <i data-lucide="sparkle" class="w-9 h-9 text-ouro"></i>
+                <h3 class="mt-5 font-serif text-3xl sm:text-4xl font-medium leading-tight">Preenchimento Labial</h3>
+                <p class="mt-4 text-cafe/70 leading-relaxed">Volume equilibrado, contorno definido e hidratação profunda com aspecto natural e seguro.</p>
+                <a data-wa="Olá Dra. Érica! Vim pelo site e gostaria de agendar uma avaliação de Preenchimento Labial." href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-2 bg-grafite text-marfim px-6 py-3.5 rounded-full text-sm font-medium hover:bg-cafe transition-colors">
+                  Agendar este protocolo <i data-lucide="arrow-up-right" class="w-4 h-4 text-ouro"></i>
+                </a>
+              </div>
+              <ul class="sm:col-span-2 space-y-3 text-sm text-cafe/75 sm:border-l sm:border-linho sm:pl-7">
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Contorno e projeção sob medida</li>
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Hidratação com aspecto natural</li>
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Mão leve e conforto no procedimento</li>
+              </ul>
+            </article>
+            <!-- Painel 3 -->
+            <article role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden class="tab-panel border border-linho rounded-[28px] p-7 sm:p-10 bg-marfim/60 grid sm:grid-cols-5 gap-8 items-center min-h-[340px]">
+              <div class="sm:col-span-3">
+                <i data-lucide="feather" class="w-9 h-9 text-ouro"></i>
+                <h3 class="mt-5 font-serif text-3xl sm:text-4xl font-medium leading-tight">Toxina Botulínica &amp; Rejuvenescimento</h3>
+                <p class="mt-4 text-cafe/70 leading-relaxed">Prevenção e suavização de linhas de expressão com foco em leveza, frescor e naturalidade.</p>
+                <a data-wa="Olá Dra. Érica! Vim pelo site e gostaria de agendar uma avaliação de Toxina Botulínica / Rejuvenescimento." href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-2 bg-grafite text-marfim px-6 py-3.5 rounded-full text-sm font-medium hover:bg-cafe transition-colors">
+                  Agendar este protocolo <i data-lucide="arrow-up-right" class="w-4 h-4 text-ouro"></i>
+                </a>
+              </div>
+              <ul class="sm:col-span-2 space-y-3 text-sm text-cafe/75 sm:border-l sm:border-linho sm:pl-7">
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Expressão preservada</li>
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Abordagem preventiva e corretiva</li>
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Aspecto descansado e leve</li>
+              </ul>
+            </article>
+            <!-- Painel 4 -->
+            <article role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden class="tab-panel border border-linho rounded-[28px] p-7 sm:p-10 bg-marfim/60 grid sm:grid-cols-5 gap-8 items-center min-h-[340px]">
+              <div class="sm:col-span-3">
+                <i data-lucide="flower-2" class="w-9 h-9 text-ouro"></i>
+                <h3 class="mt-5 font-serif text-3xl sm:text-4xl font-medium leading-tight">Bioestimuladores &amp; Cuidados Avançados</h3>
+                <p class="mt-4 text-cafe/70 leading-relaxed">Espaço reservado para protocolos complementares faciais e corporais — texto ajustável com o material oficial da clínica.</p>
+                <a data-wa="Olá Dra. Érica! Vim pelo site e gostaria de saber mais sobre Bioestimuladores e cuidados avançados." href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-2 bg-grafite text-marfim px-6 py-3.5 rounded-full text-sm font-medium hover:bg-cafe transition-colors">
+                  Agendar este protocolo <i data-lucide="arrow-up-right" class="w-4 h-4 text-ouro"></i>
+                </a>
+              </div>
+              <ul class="sm:col-span-2 space-y-3 text-sm text-cafe/75 sm:border-l sm:border-linho sm:pl-7">
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Estímulo de colágeno</li>
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Protocolos faciais e corporais</li>
+                <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-bronze mt-0.5 shrink-0"></i> Lista final a confirmar com a clínica</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="py-20 sm:py-28 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-14 lg:gap-10 items-center">
+        <!-- Molduras -->
+        <div class="lg:col-span-5 relative order-2 lg:order-1">
+          <div class="reveal placeholder-frame relative aspect-[4/5] rounded-[28px] border border-linho flex flex-col items-center justify-center text-center px-8 mr-10 sm:mr-24 lg:mr-10">
+            <span class="seal w-16 h-16"><span class="text-3xl">EF</span></span>
+            <p class="mt-5 font-serif text-xl text-cafe">Foto oficial da Dra. Érica</p>
+            <p class="mt-1 text-xs text-cafe/55 tracking-wide">Espaço reservado — imagem enviada pela clínica</p>
+          </div>
+          <div class="reveal reveal-d2 placeholder-frame absolute -bottom-10 right-0 w-[52%] aspect-square rounded-[22px] border-4 border-marfim shadow-xl flex flex-col items-center justify-center text-center px-4">
+            <i data-lucide="armchair" class="w-7 h-7 text-bronze"></i>
+            <p class="mt-3 font-serif text-base sm:text-lg leading-tight">Consultório</p>
+            <p class="text-[10.5px] text-cafe/55 mt-0.5">Foto do ambiente</p>
+          </div>
+        </div>
+
+        <!-- Texto -->
+        <div class="lg:col-span-7 lg:pl-10 order-1 lg:order-2">
+          <p class="reveal text-xs tracking-[.22em] uppercase text-bronze font-medium">Sobre a Dra. Érica Félix</p>
+          <h2 class="reveal reveal-d1 mt-4 font-serif text-4xl sm:text-5xl lg:text-[58px] leading-[1.05] font-medium">Técnica precisa, <em class="gold-text">mão leve</em> e um olhar que acolhe.</h2>
+          <p class="reveal reveal-d2 mt-6 inline-flex items-center gap-2 bg-grafite text-marfim text-xs tracking-[.16em] uppercase px-4 py-2 rounded-full">
+            <i data-lucide="badge-check" class="w-4 h-4 text-ouro"></i> Farmacêutica Esteta • CRF/RJ 17931
+          </p>
+          <div class="reveal mt-7 space-y-4 text-cafe/75 leading-relaxed text-[15.5px] sm:text-base max-w-2xl">
+            <p>Especialista em rejuvenescimento e Full Face com naturalidade, a Dra. Érica conduz cada paciente com calma e transparência: desde a primeira consulta, cada etapa é explicada com clareza — o que será feito, por que e o que esperar.</p>
+            <p>É isso que as avaliações mais destacam: a <strong class="text-cafe font-semibold">mão leve</strong>, a <strong class="text-cafe font-semibold">segurança em todos os detalhes</strong> e um resultado pensado para elevar a autoestima sem perder a essência de quem você é.</p>
+          </div>
+          <div class="reveal mt-10 grid grid-cols-3 gap-4 max-w-lg">
+            <div class="border-t border-ouro pt-4">
+              <p class="font-serif text-3xl sm:text-4xl">5,0</p>
+              <p class="text-[11px] sm:text-xs text-cafe/60 mt-1">nota no Google</p>
+            </div>
+            <div class="border-t border-ouro pt-4">
+              <p class="font-serif text-3xl sm:text-4xl">34</p>
+              <p class="text-[11px] sm:text-xs text-cafe/60 mt-1">avaliações reais</p>
+            </div>
+            <div class="border-t border-ouro pt-4">
+              <p class="font-serif text-3xl sm:text-4xl">3</p>
+              <p class="text-[11px] sm:text-xs text-cafe/60 mt-1">regiões em Niterói</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <section id="avaliacoes" class="bg-grafite text-marfim py-20 sm:py-28 scroll-mt-20 relative overflow-hidden">
+      <div class="absolute -top-40 -right-40 w-[480px] h-[480px] rounded-full border border-ouro/10" aria-hidden="true"></div>
+      <div class="absolute -top-24 -right-24 w-[320px] h-[320px] rounded-full border border-ouro/10" aria-hidden="true"></div>
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-7">
+            <p class="reveal text-xs tracking-[.22em] uppercase text-ouro font-medium">O que dizem os pacientes</p>
+            <h2 class="reveal reveal-d1 mt-4 font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-medium">Confiança construída <em class="text-ouro">em cada detalhe.</em></h2>
+          </div>
+          <div class="reveal reveal-d2 lg:col-span-5 lg:text-right">
+            <div class="inline-flex items-center gap-4 border border-marfim/15 rounded-2xl px-5 py-4">
+              <span class="font-serif text-5xl text-ouro leading-none">5,0</span>
+              <span class="text-left">
+                <span class="flex gap-0.5 text-ouro" aria-hidden="true"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></span>
+                <span class="block text-xs text-marfim/65 mt-1">34 avaliações no Google</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-14 grid md:grid-cols-2 gap-5 lg:gap-6">
+          <figure class="reveal bg-marfim/[.04] border border-marfim/10 rounded-[24px] p-7 sm:p-8 md:translate-y-0">
+            <i data-lucide="quote" class="w-7 h-7 text-ouro/70"></i>
+            <blockquote class="mt-4 font-serif text-xl sm:text-[22px] leading-snug text-marfim/90">“Fiz meu primeiro preenchimento labial e aplicação de botox com a Dra. Érica e estou simplesmente encantada com o resultado! O atendimento foi extremamente profissional, atencioso e cuidadoso. Me senti segura o tempo todo...”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-full bg-ouro/15 text-ouro flex items-center justify-center font-serif text-lg">Y</span>
+              <span><span class="block text-sm font-medium">Yasmin Rodrigues</span><span class="block text-xs text-marfim/50">Avaliação no Google</span></span>
+            </figcaption>
+          </figure>
+          <figure class="reveal reveal-d1 bg-marfim/[.04] border border-marfim/10 rounded-[24px] p-7 sm:p-8 md:translate-y-10">
+            <i data-lucide="quote" class="w-7 h-7 text-ouro/70"></i>
+            <blockquote class="mt-4 font-serif text-xl sm:text-[22px] leading-snug text-marfim/90">“Tive uma experiência excepcional com a Dra. Érica. Desde o momento em que cheguei, fui recebido com um sorriso acolhedor e um profissionalismo impecável. O atendimento foi excepcional, superando minhas expectativas.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-full bg-ouro/15 text-ouro flex items-center justify-center font-serif text-lg">G</span>
+              <span><span class="block text-sm font-medium">Gabriel Baliski</span><span class="block text-xs text-marfim/50">Avaliação no Google</span></span>
+            </figcaption>
+          </figure>
+          <figure class="reveal bg-marfim/[.04] border border-marfim/10 rounded-[24px] p-7 sm:p-8">
+            <i data-lucide="quote" class="w-7 h-7 text-ouro/70"></i>
+            <blockquote class="mt-4 font-serif text-xl sm:text-[22px] leading-snug text-marfim/90">“Tive uma excelente experiência ao realizar a harmonização facial com a Dra. Érica Félix. Desde a primeira consulta, ela foi muito atenciosa, explicou cada etapa com clareza e deixou tranquila durante todo o processo.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-full bg-ouro/15 text-ouro flex items-center justify-center font-serif text-lg">A</span>
+              <span><span class="block text-sm font-medium">Aline Duarte</span><span class="block text-xs text-marfim/50">Avaliação no Google</span></span>
+            </figcaption>
+          </figure>
+          <figure class="reveal reveal-d1 bg-marfim/[.04] border border-marfim/10 rounded-[24px] p-7 sm:p-8 md:translate-y-10">
+            <i data-lucide="quote" class="w-7 h-7 text-ouro/70"></i>
+            <blockquote class="mt-4 font-serif text-xl sm:text-[22px] leading-snug text-marfim/90">“Fiz meus procedimentos de harmonização facial e corporal com a Dra. Érica Félix e simplesmente amei o resultado! Ela é extremamente atenciosa, cuidadosa e transmite muita segurança em cada detalhe.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-full bg-ouro/15 text-ouro flex items-center justify-center font-serif text-lg">A</span>
+              <span><span class="block text-sm font-medium">Amanda Souza de Lemos</span><span class="block text-xs text-marfim/50">Avaliação no Google</span></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="reveal mt-16 md:mt-24 flex justify-center">
+          <a data-maps href="https://www.google.com/maps/search/?api=1&amp;query=Dra%20%C3%89rica%20F%C3%A9lix%20Harmoniza%C3%A7%C3%A3o%20Facial%20Niter%C3%B3i" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border border-ouro/50 text-ouro px-6 py-3.5 rounded-full text-sm font-medium hover:bg-ouro hover:text-grafite transition-colors">
+            Ver todas as avaliações no Google <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIDADES -->
+    <section id="unidades" class="bg-white py-20 sm:py-28 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-3xl">
+          <p class="reveal text-xs tracking-[.22em] uppercase text-bronze font-medium">Atendimento &amp; Regiões em Niterói</p>
+          <h2 class="reveal reveal-d1 mt-4 font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-medium">Perto de você, <em class="text-bronze">em três endereços.</em></h2>
+          <p class="reveal reveal-d2 mt-5 text-cafe/65 leading-relaxed">Atendimento com hora marcada. Endereços completos e horários oficiais serão inseridos após a confirmação com a clínica.</p>
+        </div>
+
+        <div class="mt-12 grid sm:grid-cols-3 gap-4 lg:gap-6">
+          <div class="reveal border border-linho rounded-[24px] p-7 bg-marfim/50 hover:border-ouro transition-colors">
+            <i data-lucide="map-pin" class="w-6 h-6 text-ouro"></i>
+            <h3 class="mt-5 font-serif text-3xl font-medium">Icaraí</h3>
+            <p class="mt-2 text-sm text-cafe/55">Niterói - RJ</p>
+            <div class="gold-line my-5 opacity-60"></div>
+            <p class="text-sm text-cafe/60 italic">Endereço e horários — a confirmar</p>
+          </div>
+          <div class="reveal reveal-d1 border border-linho rounded-[24px] p-7 bg-marfim/50 hover:border-ouro transition-colors">
+            <i data-lucide="map-pin" class="w-6 h-6 text-ouro"></i>
+            <h3 class="mt-5 font-serif text-3xl font-medium">Centro</h3>
+            <p class="mt-2 text-sm text-cafe/55">Niterói - RJ</p>
+            <div class="gold-line my-5 opacity-60"></div>
+            <p class="text-sm text-cafe/60 italic">Endereço e horários — a confirmar</p>
+          </div>
+          <div class="reveal reveal-d2 border border-linho rounded-[24px] p-7 bg-marfim/50 hover:border-ouro transition-colors">
+            <i data-lucide="map-pin" class="w-6 h-6 text-ouro"></i>
+            <h3 class="mt-5 font-serif text-3xl font-medium">Piratininga</h3>
+            <p class="mt-2 text-sm text-cafe/55">Niterói - RJ</p>
+            <div class="gold-line my-5 opacity-60"></div>
+            <p class="text-sm text-cafe/60 italic">Endereço e horários — a confirmar</p>
+          </div>
+        </div>
+
+        <!-- CTA final -->
+        <div class="reveal mt-10 bg-grafite text-marfim rounded-[28px] p-8 sm:p-12 grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 flex items-center gap-5">
+            <span class="seal w-16 h-16 ring-1 ring-ouro/30 hidden sm:inline-flex"><span class="text-3xl">EF</span></span>
+            <div>
+              <p class="font-serif text-3xl sm:text-4xl leading-tight">Sua avaliação começa com uma conversa.</p>
+              <p class="mt-2 text-sm text-marfim/60">Tire dúvidas e escolha a unidade mais próxima.</p>
+            </div>
+          </div>
+          <div class="lg:col-span-6 flex flex-col sm:flex-row lg:justify-end gap-3">
+            <a data-wa href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-ouro text-grafite px-6 py-3.5 rounded-full text-sm font-semibold hover:bg-[#d4ad69] transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+            </a>
+            <a href="https://www.instagram.com/dra.ericafelix/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 border border-marfim/25 px-6 py-3.5 rounded-full text-sm font-medium hover:border-ouro hover:text-ouro transition-colors">
+              <i data-lucide="instagram" class="w-4 h-4"></i> @dra.ericafelix
+            </a>
+            <a data-maps href="https://www.google.com/maps/search/?api=1&amp;query=Dra%20%C3%89rica%20F%C3%A9lix%20Harmoniza%C3%A7%C3%A3o%20Facial%20Niter%C3%B3i" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 border border-marfim/25 px-6 py-3.5 rounded-full text-sm font-medium hover:border-ouro hover:text-ouro transition-colors">
+              <i data-lucide="star" class="w-4 h-4"></i> Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-grafite text-marfim/60 border-t border-marfim/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-12 pb-28 sm:pb-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-sm">
+      <div class="flex items-center gap-3">
+        <span class="seal w-11 h-11 ring-1 ring-ouro/25"><span class="text-xl">EF</span></span>
+        <div class="leading-tight">
+          <p class="font-serif text-marfim tracking-[.16em]">DRA. ÉRICA FÉLIX</p>
+          <p class="text-[11px] tracking-[.2em] uppercase text-ouro/80">Farmacêutica Esteta • CRF/RJ 17931</p>
+        </div>
+      </div>
+      <div class="md:text-right text-xs leading-relaxed">
+        <p>© <span id="ano">2026</span> Dra. Érica Félix — Harmonização Facial &amp; Estética Avançada. Niterói - RJ.</p>
+        <p class="mt-1 text-marfim/40">Prévia demonstrativa • Resultados variam de pessoa para pessoa.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a data-wa href="https://wa.me/5521974720456?text=Ol%C3%A1%20Dra.%20%C3%89rica!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer"
+     class="wa-pulse fixed z-50 right-4 bottom-4 sm:right-6 sm:bottom-6 isolate w-16 h-16 rounded-full bg-grafite border border-ouro/60 shadow-[0_14px_30px_-8px_rgba(20,18,16,.6)] flex items-center justify-center hover:scale-105 transition-transform"
+     style="margin-bottom: env(safe-area-inset-bottom);"
+     aria-label="Agendar avaliação pelo WhatsApp">
+    <svg viewBox="0 0 32 32" class="w-7 h-7" fill="#C69C53" aria-hidden="true"><path d="M16.04 3C9.05 3 3.38 8.66 3.38 15.65c0 2.23.58 4.41 1.69 6.33L3.27 28.6l6.79-1.78a12.6 12.6 0 0 0 5.98 1.52h.01c6.98 0 12.66-5.67 12.66-12.66 0-3.38-1.32-6.56-3.71-8.95A12.57 12.57 0 0 0 16.04 3Zm0 23.2h-.01a10.5 10.5 0 0 1-5.36-1.47l-.38-.23-4.03 1.06 1.08-3.93-.25-.4a10.48 10.48 0 0 1-1.61-5.58c0-5.81 4.73-10.53 10.56-10.53 2.82 0 5.47 1.1 7.46 3.09a10.47 10.47 0 0 1 3.08 7.45c0 5.81-4.73 10.54-10.54 10.54Zm5.78-7.89c-.32-.16-1.87-.92-2.16-1.03-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.34-.49-2.55-1.57-.94-.84-1.58-1.88-1.76-2.2-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.62s1.13 3.04 1.29 3.25c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.76.24 1.44.2 1.98.12.6-.09 1.87-.76 2.13-1.5.26-.74.26-1.37.18-1.5-.08-.13-.29-.21-.61-.37Z"/></svg>
+  </a>
+
+  <script>
+    (function () {
+      var WA_NUMBER = '5521974720456';
+      var WA_DEFAULT = 'Olá Dra. Érica! Vim pelo site e gostaria de agendar uma avaliação.';
+      var MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Dra Érica Félix Harmonização Facial Niterói');
+
+      document.querySelectorAll('[data-wa]').forEach(function (a) {
+        var msg = a.getAttribute('data-wa') || WA_DEFAULT;
+        a.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
+      });
+      document.querySelectorAll('[data-maps]').forEach(function (a) { a.href = MAPS_URL; });
+
+      document.getElementById('ano').textContent = new Date().getFullYear();
+
+      if (window.lucide) { window.lucide.createIcons(); }
+
+      // Header ao rolar
+      var header = document.getElementById('topo');
+      var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 10); };
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+      // Menu mobile
+      var btn = document.getElementById('menuBtn');
+      var menu = document.getElementById('mobileMenu');
+      btn.addEventListener('click', function () {
+        var open = menu.classList.toggle('hidden') === false;
+        btn.setAttribute('aria-expanded', String(open));
+        btn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+        header.classList.add('is-scrolled');
+      });
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-label', 'Abrir menu'); });
+      });
+
+      // Abas de especialidades
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+      function selectTab(tab, focus) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (focus) tab.focus();
+        if (window.innerWidth < 1024) tab.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+      }
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { selectTab(t, false); });
+        t.addEventListener('keydown', function (e) {
+          var dir = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
+          if (dir) { e.preventDefault(); selectTab(tabs[(i + dir + tabs.length) % tabs.length], true); }
+        });
+      });
+
+      // Animações de entrada
+      var items = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        items.forEach(function (el) { io.observe(el); });
+      } else {
+        items.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>
